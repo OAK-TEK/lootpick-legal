@@ -17,10 +17,10 @@ https://oak-tek.github.io/lootpick-legal/privacy/
 | Photos | Profile picture | Yes | No | Account management | Optional, Google sign-in only |
 | App activity | App interactions | Yes | No | Analytics, app functionality | Required |
 | App activity | Other user-generated content | Yes | No | App functionality | Required, wishlist, backlog, alerts, bio, handles |
-| Financial info | Purchase history | Yes | No | App functionality | Required, logged purchases and subscription status |
+| Financial info | Purchase history | Yes | No | App functionality, analytics | Required, logged purchases and subscription status |
 | Device or other IDs | Device or other IDs | Yes | Yes | Advertising, analytics | Required for free tier |
 | App info and performance | Crash logs, diagnostics | Yes | No | Analytics | Required |
-| Location | Approximate location | Yes | Yes | Advertising | Free tier only, derived by Google from IP |
+| Location | Approximate location | Yes | Yes | Advertising, analytics | Derived from IP: by Google on the free tier, by PostHog unless usage data is switched off |
 
 ## Answers to the standard questions
 
